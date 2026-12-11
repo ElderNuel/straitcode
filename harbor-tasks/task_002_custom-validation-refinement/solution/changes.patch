@@ -1,0 +1,63 @@
+diff --git a/packages/zod/src/types/string.ts b/packages/zod/src/types/string.ts
+index 8b2dbef..1234456 100644
+--- a/packages/zod/src/types/string.ts
++++ b/packages/zod/src/types/string.ts
+@@ -45,6 +45,21 @@ export class ZodString extends ZodType<string> {
+     return this.refine((val) => val.length <= max, { message: `String must be at most ${max} characters` });
+   }
+ 
++  lengthBetween(min: number, max: number, options?: { code?: string; message?: string }) {
++    return this.refine(
++      (val) => val.length >= min && val.length <= max,
++      {
++        message: options?.message ?? `String length must be between ${min} and ${max}`,
++        params: { code: options?.code ?? "invalid_string_length_range" },
++      }
++    );
++  }
++
+   email(message?: string) {
+     return this.refine((val) => emailRegex.test(val), { message: message ?? "Invalid email" });
+   }
+diff --git a/packages/zod/src/types/array.ts b/packages/zod/src/types/array.ts
+index 112aaee..2345678 100644
+--- a/packages/zod/src/types/array.ts
++++ b/packages/zod/src/types/array.ts
+@@ -35,6 +35,21 @@ export class ZodArray<T extends ZodTypeAny> extends ZodType<T[]> {
+     return this.refine((val) => val.length <= max, { message: `Array must have at most ${max} items` });
+   }
+ 
++  lengthBetween(min: number, max: number, options?: { code?: string; message?: string }) {
++    return this.refine(
++      (val) => val.length >= min && val.length <= max,
++      {
++        message: options?.message ?? `Array length must be between ${min} and ${max}`,
++        params: { code: options?.code ?? "invalid_array_length_range" },
++      }
++    );
++  }
++
+   nonempty(message?: string) {
+     return this.refine((val) => val.length > 0, { message: message ?? "Array cannot be empty" });
+   }
+diff --git a/packages/zod/src/types/number.ts b/packages/zod/src/types/number.ts
+index 443bbff..3456789 100644
+--- a/packages/zod/src/types/number.ts
++++ b/packages/zod/src/types/number.ts
+@@ -40,6 +40,21 @@ export class ZodNumber extends ZodType<number> {
+     return this.refine((val) => val <= max, { message: `Number must be at most ${max}` });
+   }
+ 
++  rangeBetween(min: number, max: number, options?: { code?: string; message?: string }) {
++    return this.refine(
++      (val) => val >= min && val <= max,
++      {
++        message: options?.message ?? `Number must be between ${min} and ${max}`,
++        params: { code: options?.code ?? "invalid_number_range" },
++      }
++    );
++  }
++
+   int(message?: string) {
+     return this.refine((val) => Number.isInteger(val), { message: message ?? "Number must be an integer" });
+   }

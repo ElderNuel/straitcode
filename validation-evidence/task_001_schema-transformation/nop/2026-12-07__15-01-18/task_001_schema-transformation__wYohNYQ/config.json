@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation"
+    },
+    "trial_name": "task_001_schema-transformation__wYohNYQ",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_001_schema-transformation\\nop\\2026-12-07__15-01-18",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "47714598-aee7-4440-9d3a-ba2817b3929d"
+}

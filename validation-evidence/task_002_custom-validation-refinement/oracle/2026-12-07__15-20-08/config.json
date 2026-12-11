@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-07__15-20-08",
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_002_custom-validation-refinement\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_002_custom-validation-refinement"
+        }
+    ]
+}

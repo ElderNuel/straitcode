@@ -1,0 +1,5 @@
+[
+  "string normalization helpers should trim whitespace with .trim()",
+  "string normalization helpers should normalize unicode with .normalize()",
+  "string normalization helpers should chain correctly with validations"
+]

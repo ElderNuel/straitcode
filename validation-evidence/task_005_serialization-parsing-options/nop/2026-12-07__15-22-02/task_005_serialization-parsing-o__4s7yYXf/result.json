@@ -1,0 +1,104 @@
+{
+    "id": "7093c871-7602-4ef4-aed3-b6d934fe0943",
+    "task_name": "task_005_serialization-parsing-options",
+    "trial_name": "task_005_serialization-parsing-o__4s7yYXf",
+    "trial_uri": "file:///C:/Elder%20Nuel/Projects/straitcode/validation-evidence/task_005_serialization-parsing-options/nop/2026-12-07__15-22-02/task_005_serialization-parsing-o__4s7yYXf",
+    "task_id": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_005_serialization-parsing-options"
+    },
+    "source": null,
+    "task_checksum": "663fde21a58172984a544af76ba4bf01d2b93744be76ae8f98d2048fac34d8ec",
+    "config": {
+        "task": {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_005_serialization-parsing-options",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "task_005_serialization-parsing-o__4s7yYXf",
+        "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_005_serialization-parsing-options\\nop\\2026-12-07__15-22-02",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": false,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8f6bd88b-f445-48fa-b57e-a34315c80346",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment task_005_serialization-parsing-options. Command: docker compose --project-name task_005_serialization-parsing-o__4s7yyxf__env --project-directory C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_005_serialization-parsing-options\\environment -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp19gzza0r\\task_005_serialization-parsing-o__4s7yYXf__env-docker-compose-resources.json -f C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp0vawpzsp\\docker-compose-environment.json -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpf42trpgi\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task_005_serialization-parsing-o__4s7yyxf__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 729B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 461B 0.0s done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/node:22-bookworm\n#3 DONE 0.9s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/7] FROM docker.io/library/node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844\n#5 resolve docker.io/library/node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844 0.1s done\n#5 DONE 0.1s\n\n#6 [2/7] RUN apt-get update && apt-get install -y --no-install-recommends     git ca-certificates bash     && rm -rf /var/lib/apt/lists/*\n#6 CACHED\n\n#7 [3/7] RUN corepack enable && corepack prepare pnpm@latest --activate\n#7 CACHED\n\n#8 [4/7] WORKDIR /workspace/repo\n#8 CACHED\n\n#9 [5/7] RUN git clone https://github.com/colinhacks/zod.git . && git checkout 9758cb66f47e82328f80ca59974dad0707f9ed48\n#9 CACHED\n\n#10 [6/7] RUN pnpm install --frozen-lockfile || pnpm install\n#10 0.626 Unsupported package manager specification (nub@0.8.3)\n#10 0.718 Unsupported package manager specification (nub@0.8.3)\n#10 ERROR: process \"/bin/sh -c pnpm install --frozen-lockfile || pnpm install\" did not complete successfully: exit code: 1\n------\n > [6/7] RUN pnpm install --frozen-lockfile || pnpm install:\n0.626 Unsupported package manager specification (nub@0.8.3)\n0.718 Unsupported package manager specification (nub@0.8.3)\n------\nDockerfile:11\n\n--------------------\n\n   9 |     WORKDIR /workspace/repo\n\n  10 |     RUN git clone https://github.com/colinhacks/zod.git . && git checkout 9758cb66f47e82328f80ca59974dad0707f9ed48\n\n  11 | >>> RUN pnpm install --frozen-lockfile || pnpm install\n\n  12 |     RUN pnpm build\n\n  13 |     \n\n--------------------\n\nfailed to solve: process \"/bin/sh -c pnpm install --frozen-lockfile || pnpm install\" did not complete successfully: exit code: 1\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 606, in run\n    await self._prepare()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 645, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 1849, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 1855, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"C:\\Program Files\\Python313\\Lib\\asyncio\\tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker.py\", line 1065, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker.py\", line 765, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment task_005_serialization-parsing-options. Command: docker compose --project-name task_005_serialization-parsing-o__4s7yyxf__env --project-directory C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_005_serialization-parsing-options\\environment -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp19gzza0r\\task_005_serialization-parsing-o__4s7yYXf__env-docker-compose-resources.json -f C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp0vawpzsp\\docker-compose-environment.json -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpf42trpgi\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task_005_serialization-parsing-o__4s7yyxf__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 729B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 461B 0.0s done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/node:22-bookworm\n#3 DONE 0.9s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/7] FROM docker.io/library/node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844\n#5 resolve docker.io/library/node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844 0.1s done\n#5 DONE 0.1s\n\n#6 [2/7] RUN apt-get update && apt-get install -y --no-install-recommends     git ca-certificates bash     && rm -rf /var/lib/apt/lists/*\n#6 CACHED\n\n#7 [3/7] RUN corepack enable && corepack prepare pnpm@latest --activate\n#7 CACHED\n\n#8 [4/7] WORKDIR /workspace/repo\n#8 CACHED\n\n#9 [5/7] RUN git clone https://github.com/colinhacks/zod.git . && git checkout 9758cb66f47e82328f80ca59974dad0707f9ed48\n#9 CACHED\n\n#10 [6/7] RUN pnpm install --frozen-lockfile || pnpm install\n#10 0.626 Unsupported package manager specification (nub@0.8.3)\n#10 0.718 Unsupported package manager specification (nub@0.8.3)\n#10 ERROR: process \"/bin/sh -c pnpm install --frozen-lockfile || pnpm install\" did not complete successfully: exit code: 1\n------\n > [6/7] RUN pnpm install --frozen-lockfile || pnpm install:\n0.626 Unsupported package manager specification (nub@0.8.3)\n0.718 Unsupported package manager specification (nub@0.8.3)\n------\nDockerfile:11\n\n--------------------\n\n   9 |     WORKDIR /workspace/repo\n\n  10 |     RUN git clone https://github.com/colinhacks/zod.git . && git checkout 9758cb66f47e82328f80ca59974dad0707f9ed48\n\n  11 | >>> RUN pnpm install --frozen-lockfile || pnpm install\n\n  12 |     RUN pnpm build\n\n  13 |     \n\n--------------------\n\nfailed to solve: process \"/bin/sh -c pnpm install --frozen-lockfile || pnpm install\" did not complete successfully: exit code: 1\n\n. Stderr: None. \n",
+        "occurred_at": "2026-12-07T14:22:07.419309Z"
+    },
+    "started_at": "2026-12-07T14:22:03.557000Z",
+    "finished_at": "2026-12-07T14:22:08.749667Z",
+    "environment_setup": {
+        "started_at": "2026-12-07T14:22:03.735361Z",
+        "finished_at": "2026-12-07T14:22:07.414375Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

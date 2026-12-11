@@ -1,0 +1,5 @@
+[
+  "safeJsonParse feature should successfully parse valid JSON string",
+  "safeJsonParse feature should return failure on malformed JSON string without throwing",
+  "safeJsonParse feature should handle non-string inputs normally"
+]

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "harbor-tasks\\task_001_schema-transformation"
+    },
+    "trial_name": "task_001_schema-transformation__KSadT5z",
+    "trials_dir": "validation-evidence\\task_001_schema-transformation\\nop\\2026-12-07__22-54-56",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "bc5dd51c-77fd-42cc-8e48-da95f0f0e2d0"
+}

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_004_union-record-composition"
+    },
+    "trial_name": "task_004_union-record-compositio__AXYRsFd",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_004_union-record-composition\\nop\\2026-12-07__15-21-08",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "cef4c7d2-c088-4786-a512-94d872cc96cb"
+}

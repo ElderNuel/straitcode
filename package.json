@@ -1,0 +1,25 @@
+{
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/cli.ts generate",
+    "validate": "tsx src/cli.ts validate",
+    "evaluate": "tsx src/cli.ts evaluate",
+    "pipeline": "tsx src/cli.ts pipeline",
+    "test": "vitest run harbor-tasks",
+    "test:harbor": "vitest run harbor-tasks"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^18.0.10"
+  },
+  "allowScripts": {
+    "protobufjs@7.6.6": true,
+    "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

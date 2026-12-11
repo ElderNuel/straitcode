@@ -1,0 +1,23 @@
+diff --git a/packages/zod/src/ZodError.ts b/packages/zod/src/ZodError.ts
+index abc1234..def5678 100644
+--- a/packages/zod/src/ZodError.ts
++++ b/packages/zod/src/ZodError.ts
+@@ -115,6 +115,22 @@ export class ZodError extends Error {
+     return accuracy;
+   }
+ 
++  pathSummary(): Record<string, string[]> {
++    const summary: Record<string, string[]> = {};
++    for (const issue of this.issues) {
++      const pathKey = issue.path.join(".");
++      if (!summary[pathKey]) {
++        summary[pathKey] = [];
++      }
++      summary[pathKey].push(issue.message);
++    }
++    return summary;
++  }
++
+   static override create = (issues: ZodIssue[]) => {
+     const error = new ZodError(issues);
+     return error;

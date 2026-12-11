@@ -1,0 +1,52 @@
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\trial\trial.py", line 606, in run
+    await self._prepare()
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\trial\trial.py", line 645, in _prepare
+    await self._setup_agent_environment()
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\trial\trial.py", line 1849, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\trial\trial.py", line 1855, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "C:\Program Files\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\environments\docker\docker.py", line 1065, in start
+    await self._run_docker_compose_command(["build"])
+  File "C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\environments\docker\docker.py", line 765, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment task_001_schema-transformation. Command: docker compose --project-name task_001_schema-transformation__jfwctr2__env --project-directory C:\Elder Nuel\Projects\straitcode\harbor-tasks\task_001_schema-transformation\environment -f C:\Users\LENOVO\AppData\Local\Temp\tmpiszzensa\task_001_schema-transformation__jfwCTr2__env-docker-compose-resources.json -f C:\Users\LENOVO\AppData\Roaming\Python\Python313\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\LENOVO\AppData\Local\Temp\tmpe61v1pkb\docker-compose-environment.json -f C:\Users\LENOVO\AppData\Local\Temp\tmp1uwbwbml\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task_001_schema-transformation__jfwctr2__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 709B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.16kB 0.0s done
+#2 DONE 0.0s
+
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/node:22-bookworm
+#4 ERROR: failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host
+------
+ > [internal] load metadata for docker.io/library/node:22-bookworm:
+------
+Dockerfile:1
+
+--------------------
+
+   1 | >>> FROM node:22-bookworm
+
+   2 |     
+
+   3 |     ENV npm_config_manage_package_manager_versions=false
+
+--------------------
+
+failed to solve: node:22-bookworm: failed to resolve source metadata for docker.io/library/node:22-bookworm: failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host
+
+. Stderr: None. 

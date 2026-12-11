@@ -1,0 +1,28 @@
+diff --git a/packages/zod/src/types/object.ts b/packages/zod/src/types/object.ts
+index 1234567..89abcdef 100644
+--- a/packages/zod/src/types/object.ts
++++ b/packages/zod/src/types/object.ts
+@ -100,6 +100,24 @@ export class ZodObject<T extends ZodRawShape, U extends UnknownKeysParam = "strip
+     return new ZodObject({ ...this.shape, [key]: schema }, this._def.unknownKeys);
+   }
+ 
++  pickPreserve<K extends keyof T>(mask: { [k in K]?: true }): ZodObject<Pick<T, K>, U> {
++    const shape: any = {};
++    for (const key of Object.keys(mask)) {
++      if (mask[key as K] && key in this.shape) {
++        shape[key] = this.shape[key];
++      }
++    }
++    return new ZodObject(shape, this._def.unknownKeys);
++  }
++
++  omitPreserve<K extends keyof T>(mask: { [k in K]?: true }): ZodObject<Omit<T, K>, U> {
++    const shape: any = { ...this.shape };
++    for (const key of Object.keys(mask)) {
++      if (mask[key as K]) {
++        delete shape[key];
++      }
++    }
++    return new ZodObject(shape, this._def.unknownKeys);
++  }
+ }

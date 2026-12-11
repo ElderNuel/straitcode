@@ -1,0 +1,5 @@
+Implement a new feature on Zod schemas called safeJsonParse (and corresponding support) that accepts a JSON string (or any input), safely parses the JSON string without throwing on syntax errors, and then runs the schema validation on the parsed value, returning a structured result object ({ success: true, data } | { success: false, error }). Specifically:
+1. Add a safeJsonParse(input: unknown): SafeParseResult<T, ZodError> method to ZodType schemas.
+2. If the input is a string, it must attempt JSON.parse(input). If JSON parsing throws an error, it should return a failure result with an appropriate error (or custom ZodError containing the syntax error/issue).
+3. If input is not a string, or after successful JSON.parse, it proceeds with normal safeParse validation.
+4. Ensure proper TypeScript types and tests are exposed.

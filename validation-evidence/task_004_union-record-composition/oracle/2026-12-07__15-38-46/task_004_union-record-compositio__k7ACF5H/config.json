@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_004_union-record-composition"
+    },
+    "trial_name": "task_004_union-record-compositio__k7ACF5H",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_004_union-record-composition\\oracle\\2026-12-07__15-38-46",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "3f36ba29-5f67-4c19-b7c3-f7cb7997083d"
+}

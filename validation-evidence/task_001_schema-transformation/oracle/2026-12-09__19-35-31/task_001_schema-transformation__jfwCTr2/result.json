@@ -1,0 +1,104 @@
+{
+    "id": "f5d664ed-65f1-43eb-a2f4-d778790578d2",
+    "task_name": "task_001_schema-transformation",
+    "trial_name": "task_001_schema-transformation__jfwCTr2",
+    "trial_uri": "file:///C:/Elder%20Nuel/Projects/straitcode/validation-evidence/task_001_schema-transformation/oracle/2026-12-09__19-35-31/task_001_schema-transformation__jfwCTr2",
+    "task_id": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation"
+    },
+    "source": null,
+    "task_checksum": "85eaa5d5faaacae6051f2f3b98f9a95e8a0f58223116ef2559242795ccf0148a",
+    "config": {
+        "task": {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "task_001_schema-transformation__jfwCTr2",
+        "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_001_schema-transformation\\oracle\\2026-12-09__19-35-31",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": false,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "036fc083-1f88-4d26-a746-6db1867c6f03",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment task_001_schema-transformation. Command: docker compose --project-name task_001_schema-transformation__jfwctr2__env --project-directory C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation\\environment -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpiszzensa\\task_001_schema-transformation__jfwCTr2__env-docker-compose-resources.json -f C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpe61v1pkb\\docker-compose-environment.json -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp1uwbwbml\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task_001_schema-transformation__jfwctr2__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 709B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 1.16kB 0.0s done\n#2 DONE 0.0s\n\n#3 [auth] library/node:pull token for registry-1.docker.io\n#3 DONE 0.0s\n\n#4 [internal] load metadata for docker.io/library/node:22-bookworm\n#4 ERROR: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z\": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host\n------\n > [internal] load metadata for docker.io/library/node:22-bookworm:\n------\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM node:22-bookworm\n\n   2 |     \n\n   3 |     ENV npm_config_manage_package_manager_versions=false\n\n--------------------\n\nfailed to solve: node:22-bookworm: failed to resolve source metadata for docker.io/library/node:22-bookworm: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z\": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 606, in run\n    await self._prepare()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 645, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 1849, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\trial\\trial.py\", line 1855, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"C:\\Program Files\\Python313\\Lib\\asyncio\\tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker.py\", line 1065, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker.py\", line 765, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment task_001_schema-transformation. Command: docker compose --project-name task_001_schema-transformation__jfwctr2__env --project-directory C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation\\environment -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpiszzensa\\task_001_schema-transformation__jfwCTr2__env-docker-compose-resources.json -f C:\\Users\\LENOVO\\AppData\\Roaming\\Python\\Python313\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmpe61v1pkb\\docker-compose-environment.json -f C:\\Users\\LENOVO\\AppData\\Local\\Temp\\tmp1uwbwbml\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image task_001_schema-transformation__jfwctr2__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 709B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 1.16kB 0.0s done\n#2 DONE 0.0s\n\n#3 [auth] library/node:pull token for registry-1.docker.io\n#3 DONE 0.0s\n\n#4 [internal] load metadata for docker.io/library/node:22-bookworm\n#4 ERROR: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z\": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host\n------\n > [internal] load metadata for docker.io/library/node:22-bookworm:\n------\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM node:22-bookworm\n\n   2 |     \n\n   3 |     ENV npm_config_manage_package_manager_versions=false\n\n--------------------\n\nfailed to solve: node:22-bookworm: failed to resolve source metadata for docker.io/library/node:22-bookworm: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/e4/e4ffdbdea887d75dc9d28e0f8066cc5795baef8992d08bef1dba38471fcbc7c8/data?Expires=1796844339&Signature=GxBzER-MeX-BCi4DJTp7EAwTqoasDBJVIb-UdRa58ncAP4gqFxn~laENR5iIfzq2uWwTy-G~jaPndGjkMhITz8s4RF3PTo7FVjxbDZGHFnOCBqWNvycvAd2xUdkgwdA8V1i-G3wRhnSuqB3buv9XI7JvXhCWxsDYP~UqwCddMOHR7GcyfjTE3CN8azLJcA5dN-w4YLM7McK6B3u38JSg7jGnrLGiLQDCRoEIUp-URKhmnIfoX8IIpR1qJE8Km7WF41s3qDAd8or7UWV1rudufDkLA4lNJ8fgV9CpWGi6oKDFzlm2vp5lhaB9M2t5kVT-xYbbc8CZwlgLyHFYteHG7Q__&Key-Pair-Id=K31B9XRZB58O8Z\": dialing production.cloudfront.docker.com:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to production.cloudfront.docker.com:443: dial tcp: lookup production.cloudfront.docker.com: no such host\n\n. Stderr: None. \n",
+        "occurred_at": "2026-12-09T18:35:41.948821Z"
+    },
+    "started_at": "2026-12-09T18:35:32.865936Z",
+    "finished_at": "2026-12-09T18:35:43.075358Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T18:35:33.087116Z",
+        "finished_at": "2026-12-09T18:35:41.941501Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

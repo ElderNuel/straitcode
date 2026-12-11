@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_004_union-record-composition\\nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_004_union-record-composition"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+diff --git a/packages/zod/src/v3/types.ts b/packages/zod/src/v3/types.ts
+--- a/packages/zod/src/v3/types.ts
++++ b/packages/zod/src/v3/types.ts
+@@ -744,6 +744,7 @@ export type ZodStringCheck =
+   | { kind: "endsWith"; value: string; message?: string | undefined }
+   | { kind: "regex"; regex: RegExp; message?: string | undefined }
+   | { kind: "trim"; message?: string | undefined }
++  | { kind: "collapseWhitespace"; message?: string | undefined }
+   | { kind: "toLowerCase"; message?: string | undefined }
+   | { kind: "toUpperCase"; message?: string | undefined }
+   | { kind: "jwt"; alg?: string; message?: string | undefined }
+@@ -932,6 +933,8 @@ export class ZodString extends ZodType<string, ZodStringDef, string> {
+       } else if (check.kind === "trim") {
+         input.data = input.data.trim();
++      } else if (check.kind === "collapseWhitespace") {
++        input.data = input.data.trim().replace(/\s+/g, " ");
+       } else if (check.kind === "includes") {
+@@ -1135,6 +1138,13 @@ export class ZodString extends ZodType<string, ZodStringDef, string> {
+   trim() {
+     return new ZodString({
+       ...this._def,
+       checks: [...this._def.checks, { kind: "trim" }],
+     });
+   }
+ 
++  collapseWhitespace() {
++    return new ZodString({
++      ...this._def,
++      checks: [...this._def.checks, { kind: "collapseWhitespace" }],
++    });
++  }
++
+   toLowerCase() {

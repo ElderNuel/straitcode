@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_005_serialization-parsing-options"
+    },
+    "trial_name": "task_005_serialization-parsing-o__kLbfKVg",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_005_serialization-parsing-options\\oracle\\2026-12-07__15-39-17",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "ba914272-91c0-49cb-b5e4-d624ec618c81"
+}

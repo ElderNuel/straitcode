@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-07__15-11-18",
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_001_schema-transformation\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation"
+        }
+    ]
+}

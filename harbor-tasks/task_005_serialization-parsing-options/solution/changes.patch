@@ -1,0 +1,22 @@
+diff --git a/packages/zod/src/types.ts b/packages/zod/src/types.ts
+index 1234567..abcdefg 100644
+--- a/packages/zod/src/types.ts
++++ b/packages/zod/src/types.ts
+@@ -100,6 +100,19 @@ export class ZodType<Output = any, Input = Output, Def extends ZodTypeDef = ZodT
+     if (result.success) return result.data;
+     throw result.error;
+   }
++
++  safeJsonParse(input: unknown): SafeParseReturnType<Input, Output> {
++    let jsonInput = input;
++    if (typeof input === "string") {
++      try {
++        jsonInput = JSON.parse(input);
++      } catch (err) {
++        const zodError = new ZodError([{ code: "custom", path: [], message: `Invalid JSON: ${(err as Error).message}` }]);
++        return { success: false, error: zodError };
++      }
++    }
++    return this.safeParse(jsonInput);
++  }
+ }

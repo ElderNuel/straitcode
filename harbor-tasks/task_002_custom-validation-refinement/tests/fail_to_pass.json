@@ -1,0 +1,5 @@
+[
+  "validates string lengthBetween with custom code and message",
+  "validates array lengthBetween with custom code",
+  "validates number rangeBetween with custom code"
+]

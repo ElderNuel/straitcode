@@ -1,0 +1,12 @@
+{
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_002_custom-validation-refinement\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_002_custom-validation-refinement"
+        }
+    ]
+}

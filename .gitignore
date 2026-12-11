@@ -1,0 +1,74 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# API keys, tokens, and credential files
+*.credentials.json
+credentials.json
+service-account*.json
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and generated output
+dist/
+build/
+out/
+coverage/
+.cache/
+.vite/
+.vitest/
+.turbo/
+.next/
+*.tsbuildinfo
+*.tgz
+
+# Logs and validation artifacts
+*.log
+logs/
+harbor-out/
+evidence/
+
+# Local checkout used only as pipeline input
+zod/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and session files
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+.copilot/
+
+# Optional local planning snapshots
+project-structure.txt

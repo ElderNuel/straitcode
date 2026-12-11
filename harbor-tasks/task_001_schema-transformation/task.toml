@@ -1,0 +1,24 @@
+version = "1.0"
+
+[metadata]
+id = "task_001_schema-transformation"
+title = "Add normalize() and trim() string helper methods for preprocessing string fields"
+benchmark = "innodata-ai-hackathon-coding-task-factory"
+harbor_version = "0.25.x"
+
+[repository]
+url = "https://github.com/colinhacks/zod.git"
+base_commit = "9758cb66f47e82328f80ca59974dad0707f9ed48"
+language = "typescript"
+test_runner = "vitest"
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096

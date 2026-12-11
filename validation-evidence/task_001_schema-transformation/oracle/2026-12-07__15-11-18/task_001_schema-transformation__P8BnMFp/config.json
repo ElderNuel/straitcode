@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_001_schema-transformation"
+    },
+    "trial_name": "task_001_schema-transformation__P8BnMFp",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_001_schema-transformation\\oracle\\2026-12-07__15-11-18",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "cf565b52-d632-421b-8bf4-1b3011060cde"
+}

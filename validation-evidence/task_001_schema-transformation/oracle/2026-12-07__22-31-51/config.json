@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-07__22-31-51",
+    "jobs_dir": "validation-evidence\\task_001_schema-transformation\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "harbor-tasks\\task_001_schema-transformation"
+        }
+    ]
+}

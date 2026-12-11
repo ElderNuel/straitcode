@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_003_error-formatting-metadata"
+    },
+    "trial_name": "task_003_error-formatting-metada__uUjR7nE",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_003_error-formatting-metadata\\nop\\2026-12-07__15-38-04",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "cc6f35c7-194e-4673-95f8-1045b9153b54"
+}

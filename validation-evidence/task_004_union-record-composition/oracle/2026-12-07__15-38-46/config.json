@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-07__15-38-46",
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_004_union-record-composition\\oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_004_union-record-composition"
+        }
+    ]
+}

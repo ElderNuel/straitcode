@@ -1,0 +1,4 @@
+[
+  "object pickPreserve and omitPreserve preserves strict behavior on pickPreserve",
+  "object pickPreserve and omitPreserve preserves passthrough behavior on omitPreserve"
+]

@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-07__15-20-28",
+    "jobs_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_003_error-formatting-metadata\\nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_003_error-formatting-metadata"
+        }
+    ]
+}

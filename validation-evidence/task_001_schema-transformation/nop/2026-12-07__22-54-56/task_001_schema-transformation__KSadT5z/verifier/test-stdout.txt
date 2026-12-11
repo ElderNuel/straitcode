@@ -1,0 +1,72 @@
+cp: cannot create regular file './tests/task_001_schema-transformation.feature.test.ts': No such file or directory
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/workspace/repo[39m
+
+[31mNo test files found, exiting with code 1
+[39m
+[2mfilter: [22m[33mtests/task_001_schema-transformation.feature.test.ts[39m
+
+[30m[45m compile-mode [49m[39m 
+
+[2minclude: [22m[33mpackages/zod/src/**/*.test.ts[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[46m @zod/docs [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+[2mtypecheck include: [22m[33m**/*.test.ts[39m
+[2mtypecheck exclude: [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[46m @zod/mini [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+[2mtypecheck include: [22m[33m**/*.test.ts[39m
+[2mtypecheck exclude: [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[46m @zod/resolution [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[43m zod [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+[2mtypecheck include: [22m[33m**/*.test.ts[39m
+[2mtypecheck exclude: [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[45m @zod/benchmarks [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[43m docs-v3 [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[43m @zod/integration [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[46m @zod/treeshaking [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[30m[43m @zod/tsc-perftest [49m[39m 
+
+[2minclude: [22m[33m**/*.{test,spec}.?(c|m)[jt]s?(x)[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+

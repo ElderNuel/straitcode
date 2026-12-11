@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "C:\\Elder Nuel\\Projects\\straitcode\\harbor-tasks\\task_002_custom-validation-refinement"
+    },
+    "trial_name": "task_002_custom-validation-refin__68fLjqL",
+    "trials_dir": "C:\\Elder Nuel\\Projects\\straitcode\\validation-evidence\\task_002_custom-validation-refinement\\oracle\\2026-12-07__15-20-08",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "821bd730-b2ab-4013-8265-d6ad503f1880"
+}
